@@ -1,0 +1,143 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    background-color: #f4f4f4;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 1px solid #ddd;
+    background-color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    padding: 0%;
+    margin: 0%;
+}
+
+nav ul li a {
+    text-decoration:underline;
+    color:#4a4a9c;
+    font-weight: bold;
+}
+
+.search-bar { 
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.search-bar input {
+    padding: 5px;
+    border: 1px solid #add8e6;
+}
+
+.search-bar button {
+    padding: 5px 15px;
+    background-color: #004a7c;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+h1, h2 { text-align: center;
+         margin-top: 30px;
+    }
+
+.colors {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    
+}
+.box.Vert {background-color: #008000;}
+.box.Jaune {background-color: #ffff00;}
+.box.Rouge{background-color: #ff0000;}
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+
+.produits {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-top: 25px;
+    padding: 0px;
+
+}
+.card{ 
+    border: 1px solid #271414;
+    background-color: #f0f0f0;
+    padding: 10px;
+    border-radius: 25px;
+    width: 200px;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0,1);
+    text-align: center;
+}
+
+.card img {
+    width: 100%;
+    height: 95%;
+    object-fit: cover;
+    background-color: white;
+    border-radius: 10px;
+    border-color: black;
+}
+ 
+.form-container {
+    background-color: #c6def1;
+    width: 350px;
+    margin: 50px auto;
+    padding: 20px;
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    flex-direction: column;
+}
+
+form {
+    background-color: #dbe7f5;
+    padding: 20px;
+    border-radius: 10px;
+    width: 300px;
+    }
+
+.form-container input, textarea{
+    width: 100%;
+    margin-bottom: 10px;
+    padding: 8px;
+    border: 1px solid #999;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 10px;
+    background-color: #004a7c;
+    color: white;
+    border: none;
+    cursor: pointer;
+    align-self: center;
+}
+.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+   
